@@ -41,10 +41,10 @@
       }
     }
   </style>
-  <rect x="1" y="1" width="304" height="82" rx="16" fill="#140A0B" stroke="#2E1A1C" stroke-width="2" />
+  <rect x="1" y="1" width="304" height="82" rx="16" fill="none" stroke="rgba(255, 255, 255, 0.14)" stroke-width="2" />
   
     <g class="sq" style="animation-delay:0.38s">
-      <rect x="18" y="18" width="48" height="48" rx="12" fill="#1C0F10" stroke="#2E1A1C" stroke-width="1.2" />
+      <rect x="18" y="18" width="48" height="48" rx="12" fill="rgba(255, 255, 255, 0.04)" stroke="rgba(255, 255, 255, 0.14)" stroke-width="1.2" />
       <g transform="translate(30, 30)">
         
       <g fill="none" stroke="#FF5A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
@@ -54,8 +54,8 @@
       </g>
     
       </g>
-      <text x="80" y="38" font-size="16" font-weight="700" fill="#FBF3EC">Website</text>
-      <text x="80" y="59" font-size="12" font-weight="400" fill="#A98F8B">polaruniversity.ru</text>
+      <text x="80" y="38" font-size="16" font-weight="700" fill="#F0F6FC">Website</text>
+      <text x="80" y="59" font-size="12" font-weight="400" fill="#8B949E">polaruniversity.ru</text>
     </g>
   
 </svg>

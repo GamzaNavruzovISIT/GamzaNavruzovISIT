@@ -41,42 +41,42 @@
       }
     }
   </style>
-  <rect x="1" y="1" width="628" height="203" rx="16" fill="#140A0B" stroke="#2E1A1C" stroke-width="2" />
+  <rect x="1" y="1" width="628" height="203" rx="16" fill="none" stroke="rgba(255, 255, 255, 0.14)" stroke-width="2" />
   
     <g transform="translate(28, 26)">
       <path d="M3 2.5A1.5 1.5 0 0 1 4.5 1h9A1.5 1.5 0 0 1 15 2.5v13a.5.5 0 0 1-.8.4L9 12l-5.2 3.9a.5.5 0 0 1-.8-.4v-13z" fill="none" stroke="#FF5A5E" stroke-width="1.6" />
     </g>
-    <text x="54" y="40" font-size="18" font-weight="700" fill="#FBF3EC">SoftGIVZ</text>
+    <text x="54" y="40" font-size="18" font-weight="700" fill="#F0F6FC">SoftGIVZ</text>
     <rect class="sq" x="546" y="28" width="10" height="10" rx="2" fill="#5A0D12" style="animation-delay:0.24s" />
     <rect class="sq" x="560" y="28" width="10" height="10" rx="2" fill="#9A1218" style="animation-delay:0.32s" />
     <rect class="sq" x="574" y="28" width="10" height="10" rx="2" fill="#E1141A" style="animation-delay:0.40s" />
     <rect class="sq" x="588" y="28" width="10" height="10" rx="2" fill="#FF5A5E" style="animation-delay:0.48s" />
-    <line x1="28" y1="60" x2="602" y2="60" stroke="#2E1A1C" stroke-width="1.2" />
-    <text x="28" y="94" font-size="14" font-weight="400" fill="#A98F8B">Cross-platform desktop application built with</text>
-    <text x="28" y="119" font-size="14" font-weight="400" fill="#A98F8B">Avalonia UI &amp; MVVM.</text>
+    <line x1="28" y1="60" x2="602" y2="60" stroke="rgba(255, 255, 255, 0.14)" stroke-width="1.2" />
+    <text x="28" y="94" font-size="14" font-weight="400" fill="#8B949E">Cross-platform desktop application built with</text>
+    <text x="28" y="119" font-size="14" font-weight="400" fill="#8B949E">Avalonia UI &amp; MVVM.</text>
     <circle cx="35" cy="162" r="6" fill="#178600" />
-    <text x="50" y="167" font-size="13" font-weight="700" fill="#FBF3EC">C#</text>
+    <text x="50" y="167" font-size="13" font-weight="700" fill="#F0F6FC">C#</text>
     
       <g transform="translate(550, 150)">
         <g class="sq" style="animation-delay:0.44s">
-          <rect x="0" y="0" width="52" height="24" rx="6" fill="#1C0F10" stroke="#2E1A1C" stroke-width="1.2" />
-          <text x="26" y="16" text-anchor="middle" font-size="11" font-weight="400" fill="#A98F8B">.NET</text>
+          <rect x="0" y="0" width="52" height="24" rx="6" fill="rgba(255, 255, 255, 0.04)" stroke="rgba(255, 255, 255, 0.14)" stroke-width="1.2" />
+          <text x="26" y="16" text-anchor="middle" font-size="11" font-weight="400" fill="#8B949E">.NET</text>
         </g>
       </g>
     
     
       <g transform="translate(458, 150)">
         <g class="sq" style="animation-delay:0.38s">
-          <rect x="0" y="0" width="84" height="24" rx="6" fill="#1C0F10" stroke="#2E1A1C" stroke-width="1.2" />
-          <text x="42" y="16" text-anchor="middle" font-size="11" font-weight="400" fill="#A98F8B">Avalonia</text>
+          <rect x="0" y="0" width="84" height="24" rx="6" fill="rgba(255, 255, 255, 0.04)" stroke="rgba(255, 255, 255, 0.14)" stroke-width="1.2" />
+          <text x="42" y="16" text-anchor="middle" font-size="11" font-weight="400" fill="#8B949E">Avalonia</text>
         </g>
       </g>
     
     
       <g transform="translate(404, 150)">
         <g class="sq" style="animation-delay:0.32s">
-          <rect x="0" y="0" width="46" height="24" rx="6" fill="#1C0F10" stroke="#2E1A1C" stroke-width="1.2" />
-          <text x="23" y="16" text-anchor="middle" font-size="11" font-weight="400" fill="#A98F8B">C#</text>
+          <rect x="0" y="0" width="46" height="24" rx="6" fill="rgba(255, 255, 255, 0.04)" stroke="rgba(255, 255, 255, 0.14)" stroke-width="1.2" />
+          <text x="23" y="16" text-anchor="middle" font-size="11" font-weight="400" fill="#8B949E">C#</text>
         </g>
       </g>
     

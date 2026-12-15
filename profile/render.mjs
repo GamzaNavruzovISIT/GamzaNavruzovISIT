@@ -298,6 +298,8 @@ async function wrapSvg({ width, height, title, palette, extraCss, body, font400,
   const b64_400 = sub400.toString('base64');
   const b64_700 = sub700.toString('base64');
 
+  const cardFill = !palette.bg || palette.bg === 'transparent' ? 'none' : palette.bg;
+
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-label="${esc(title)}">
   <title>${esc(title)}</title>
   <style>
@@ -341,7 +343,7 @@ async function wrapSvg({ width, height, title, palette, extraCss, body, font400,
       }
     }
   </style>
-  <rect x="1" y="1" width="${width - 2}" height="${height - 2}" rx="16" fill="${palette.bg}" stroke="${palette.border}" stroke-width="2" />
+  <rect x="1" y="1" width="${width - 2}" height="${height - 2}" rx="16" fill="${cardFill}" stroke="${palette.border}" stroke-width="2" />
   ${body}
 </svg>
 `;
@@ -505,6 +507,14 @@ function renderAboutCard(config, palette) {
   const lineEnd = startY + (rows.length - 1) * rowH;
   const lineLen = Math.max(10, lineEnd - startY);
 
+  const segLen = Math.max(4, rowH - 16);
+  const segments = rows.slice(0, -1).map((_, i) => {
+    const y1 = startY + i * rowH + 8;
+    const y2 = startY + (i + 1) * rowH - 8;
+    const delay = (i * 0.2).toFixed(2);
+    return `<line class="branch-line" x1="56" y1="${y1}" x2="56" y2="${y2}" stroke="${palette.accent}" stroke-width="3" stroke-linecap="round" style="animation-delay:${delay}s" />`;
+  });
+
   const items = rows.map((item, i) => {
     const y = startY + i * rowH;
     const hash = shortHash(`${item.message}:${item.date}`);
@@ -514,7 +524,7 @@ function renderAboutCard(config, palette) {
 
     return `
       <g class="commit-row" style="animation-delay:${delay}s">
-        <circle cx="56" cy="${y}" r="7" fill="${isHead ? palette.accent : palette.bg}" stroke="${palette.accent}" stroke-width="3" />
+        <circle cx="56" cy="${y}" r="7" fill="${isHead ? palette.accent : 'none'}" stroke="${palette.accent}" stroke-width="3" />
         <text x="82" y="${y + 5}" font-size="14" font-weight="700" fill="${palette.accent}">${hash}</text>
         ${
           isHead
@@ -542,22 +552,23 @@ function renderAboutCard(config, palette) {
       100% { opacity: 0; transform: translateX(-10px); }
     }
     .branch-line {
-      stroke-dasharray: ${lineLen};
+      stroke-dasharray: ${segLen};
       stroke-dashoffset: 0;
       animation: draw-line 12s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+      animation-fill-mode: both;
     }
     @keyframes draw-line {
-      0% { stroke-dashoffset: ${lineLen}; opacity: 0.2; }
-      14% { stroke-dashoffset: 0; opacity: 1; }
+      0% { stroke-dashoffset: ${segLen}; opacity: 0.2; }
+      10% { stroke-dashoffset: 0; opacity: 1; }
       82% { stroke-dashoffset: 0; opacity: 1; }
-      90% { stroke-dashoffset: ${lineLen}; opacity: 0; }
-      100% { stroke-dashoffset: ${lineLen}; opacity: 0; }
+      90% { stroke-dashoffset: ${segLen}; opacity: 0; }
+      100% { stroke-dashoffset: ${segLen}; opacity: 0; }
     }
   `;
 
   const body = `
     ${cardHeaderBar(palette, 'about', 'git log --graph --oneline', width)}
-    <line class="branch-line" x1="56" y1="${startY}" x2="56" y2="${lineEnd}" stroke="${palette.accent}" stroke-width="3" stroke-linecap="round" />
+    ${segments.join('\n    ')}
     ${items.join('\n    ')}
   `;
 
@@ -826,6 +837,7 @@ function renderStreakCard(data, palette) {
 
   const statY = 268;
   const fmtRange = (a, b) => (a && b ? `${a} .. ${b}` : 'no active streak');
+  const fmtDays = (n) => `${n} ${n === 1 ? 'day' : 'days'}`;
   const cards = [
     {
       title: 'Total Contributions',
@@ -834,12 +846,12 @@ function renderStreakCard(data, palette) {
     },
     {
       title: 'Current Streak',
-      value: `${streaks.current} days`,
+      value: fmtDays(streaks.current),
       sub: fmtRange(streaks.currentStart, streaks.currentEnd)
     },
     {
       title: 'Longest Streak',
-      value: `${streaks.longest} days`,
+      value: fmtDays(streaks.longest),
       sub: fmtRange(streaks.longestStart, streaks.longestEnd)
     }
   ];
@@ -1128,7 +1140,7 @@ function buildPreviewHtml(config) {
       border-radius: 16px;
       border: 1px solid #30363d;
     }
-    .theme-panel.dark { background: #0d1117; color: #e6edf3; }
+    .theme-panel.dark { background: #000000; color: #f0f6fc; }
     .theme-panel.light { background: #ffffff; color: #1f2328; }
     .theme-badge {
       font-size: 12px;

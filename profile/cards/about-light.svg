@@ -44,16 +44,17 @@
       100% { opacity: 0; transform: translateX(-10px); }
     }
     .branch-line {
-      stroke-dasharray: 162;
+      stroke-dasharray: 38;
       stroke-dashoffset: 0;
       animation: draw-line 12s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+      animation-fill-mode: both;
     }
     @keyframes draw-line {
-      0% { stroke-dashoffset: 162; opacity: 0.2; }
-      14% { stroke-dashoffset: 0; opacity: 1; }
+      0% { stroke-dashoffset: 38; opacity: 0.2; }
+      10% { stroke-dashoffset: 0; opacity: 1; }
       82% { stroke-dashoffset: 0; opacity: 1; }
-      90% { stroke-dashoffset: 162; opacity: 0; }
-      100% { stroke-dashoffset: 162; opacity: 0; }
+      90% { stroke-dashoffset: 38; opacity: 0; }
+      100% { stroke-dashoffset: 38; opacity: 0; }
     }
   
     @media (prefers-reduced-motion: reduce) {
@@ -66,51 +67,53 @@
       }
     }
   </style>
-  <rect x="1" y="1" width="1278" height="334" rx="16" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2" />
+  <rect x="1" y="1" width="1278" height="334" rx="16" fill="none" stroke="rgba(31, 35, 40, 0.14)" stroke-width="2" />
   
     
     <rect x="28" y="28" width="12" height="12" rx="3" fill="#E1141A" />
-    <text x="48" y="39" font-size="15" font-weight="700" fill="#1E0B0C">about</text>
+    <text x="48" y="39" font-size="15" font-weight="700" fill="#1F2328">about</text>
     
-    <text x="1252" y="39" text-anchor="end" font-size="13" font-weight="400" fill="#7A5E5A">git log --graph --oneline</text>
-    <line x1="28" y1="56" x2="1252" y2="56" stroke="#EAD3CC" stroke-width="1.5" />
+    <text x="1252" y="39" text-anchor="end" font-size="13" font-weight="400" fill="#656D76">git log --graph --oneline</text>
+    <line x1="28" y1="56" x2="1252" y2="56" stroke="rgba(31, 35, 40, 0.14)" stroke-width="1.5" />
   
-    <line class="branch-line" x1="56" y1="98" x2="56" y2="260" stroke="#E1141A" stroke-width="3" stroke-linecap="round" />
+    <line class="branch-line" x1="56" y1="106" x2="56" y2="144" stroke="#E1141A" stroke-width="3" stroke-linecap="round" style="animation-delay:0.00s" />
+    <line class="branch-line" x1="56" y1="160" x2="56" y2="198" stroke="#E1141A" stroke-width="3" stroke-linecap="round" style="animation-delay:0.20s" />
+    <line class="branch-line" x1="56" y1="214" x2="56" y2="252" stroke="#E1141A" stroke-width="3" stroke-linecap="round" style="animation-delay:0.40s" />
     
       <g class="commit-row" style="animation-delay:0.20s">
         <circle cx="56" cy="98" r="7" fill="#E1141A" stroke="#E1141A" stroke-width="3" />
         <text x="82" y="103" font-size="14" font-weight="700" fill="#E1141A">505d621</text>
-        <rect x="156" y="84" width="118" height="24" rx="6" fill="#F5EAE1" stroke="#E1141A" stroke-width="1.2" />
+        <rect x="156" y="84" width="118" height="24" rx="6" fill="rgba(31, 35, 40, 0.03)" stroke="#E1141A" stroke-width="1.2" />
                <text x="215" y="101" text-anchor="middle" font-size="12" font-weight="700" fill="#E1141A">HEAD -&gt; main</text>
-        <text x="286" y="103" font-size="15" font-weight="400" fill="#1E0B0C">Building local RAG systems &amp; platform automation</text>
-        <text x="1246" y="103" text-anchor="end" font-size="13" font-weight="400" fill="#7A5E5A">today</text>
+        <text x="286" y="103" font-size="15" font-weight="400" fill="#1F2328">Building local RAG systems &amp; platform automation</text>
+        <text x="1246" y="103" text-anchor="end" font-size="13" font-weight="400" fill="#656D76">today</text>
       </g>
     
     
       <g class="commit-row" style="animation-delay:0.52s">
-        <circle cx="56" cy="152" r="7" fill="#FBF3EC" stroke="#E1141A" stroke-width="3" />
+        <circle cx="56" cy="152" r="7" fill="none" stroke="#E1141A" stroke-width="3" />
         <text x="82" y="157" font-size="14" font-weight="700" fill="#E1141A">78cbdc6</text>
         
-        <text x="162" y="157" font-size="15" font-weight="400" fill="#1E0B0C">Exploring eBPF observability, FinOps &amp; K8s internals</text>
-        <text x="1246" y="157" text-anchor="end" font-size="13" font-weight="400" fill="#7A5E5A">this week</text>
+        <text x="162" y="157" font-size="15" font-weight="400" fill="#1F2328">Exploring eBPF observability, FinOps &amp; K8s internals</text>
+        <text x="1246" y="157" text-anchor="end" font-size="13" font-weight="400" fill="#656D76">this week</text>
       </g>
     
     
       <g class="commit-row" style="animation-delay:0.84s">
-        <circle cx="56" cy="206" r="7" fill="#FBF3EC" stroke="#E1141A" stroke-width="3" />
+        <circle cx="56" cy="206" r="7" fill="none" stroke="#E1141A" stroke-width="3" />
         <text x="82" y="211" font-size="14" font-weight="700" fill="#E1141A">5b77d54</text>
         
-        <text x="162" y="211" font-size="15" font-weight="400" fill="#1E0B0C">Shipped DocMind AI assistant &amp; Avalonia desktop app</text>
-        <text x="1246" y="211" text-anchor="end" font-size="13" font-weight="400" fill="#7A5E5A">last month</text>
+        <text x="162" y="211" font-size="15" font-weight="400" fill="#1F2328">Shipped DocMind AI assistant &amp; Avalonia desktop app</text>
+        <text x="1246" y="211" text-anchor="end" font-size="13" font-weight="400" fill="#656D76">last month</text>
       </g>
     
     
       <g class="commit-row" style="animation-delay:1.16s">
-        <circle cx="56" cy="260" r="7" fill="#FBF3EC" stroke="#E1141A" stroke-width="3" />
+        <circle cx="56" cy="260" r="7" fill="none" stroke="#E1141A" stroke-width="3" />
         <text x="82" y="265" font-size="14" font-weight="700" fill="#E1141A">a30e860</text>
         
-        <text x="162" y="265" font-size="15" font-weight="400" fill="#1E0B0C">Started building cloud, Linux &amp; software systems</text>
-        <text x="1246" y="265" text-anchor="end" font-size="13" font-weight="400" fill="#7A5E5A">2024</text>
+        <text x="162" y="265" font-size="15" font-weight="400" fill="#1F2328">Started building cloud, Linux &amp; software systems</text>
+        <text x="1246" y="265" text-anchor="end" font-size="13" font-weight="400" fill="#656D76">2024</text>
       </g>
     
   

@@ -41,42 +41,42 @@
       }
     }
   </style>
-  <rect x="1" y="1" width="628" height="203" rx="16" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2" />
+  <rect x="1" y="1" width="628" height="203" rx="16" fill="none" stroke="rgba(31, 35, 40, 0.14)" stroke-width="2" />
   
     <g transform="translate(28, 26)">
       <path d="M3 2.5A1.5 1.5 0 0 1 4.5 1h9A1.5 1.5 0 0 1 15 2.5v13a.5.5 0 0 1-.8.4L9 12l-5.2 3.9a.5.5 0 0 1-.8-.4v-13z" fill="none" stroke="#E1141A" stroke-width="1.6" />
     </g>
-    <text x="54" y="40" font-size="18" font-weight="700" fill="#1E0B0C">DockerHub</text>
+    <text x="54" y="40" font-size="18" font-weight="700" fill="#1F2328">DockerHub</text>
     <rect class="sq" x="546" y="28" width="10" height="10" rx="2" fill="#F7C6BF" style="animation-delay:0.52s" />
     <rect class="sq" x="560" y="28" width="10" height="10" rx="2" fill="#F08A80" style="animation-delay:0.60s" />
     <rect class="sq" x="574" y="28" width="10" height="10" rx="2" fill="#E1141A" style="animation-delay:0.68s" />
     <rect class="sq" x="588" y="28" width="10" height="10" rx="2" fill="#9A0B10" style="animation-delay:0.76s" />
-    <line x1="28" y1="60" x2="602" y2="60" stroke="#EAD3CC" stroke-width="1.2" />
-    <text x="28" y="94" font-size="14" font-weight="400" fill="#7A5E5A">Custom Nginx container builds, multi-compose stacks</text>
-    <text x="28" y="119" font-size="14" font-weight="400" fill="#7A5E5A">&amp; Portainer labs.</text>
+    <line x1="28" y1="60" x2="602" y2="60" stroke="rgba(31, 35, 40, 0.14)" stroke-width="1.2" />
+    <text x="28" y="94" font-size="14" font-weight="400" fill="#656D76">Custom Nginx container builds, multi-compose stacks</text>
+    <text x="28" y="119" font-size="14" font-weight="400" fill="#656D76">&amp; Portainer labs.</text>
     <circle cx="35" cy="162" r="6" fill="#2496ED" />
-    <text x="50" y="167" font-size="13" font-weight="700" fill="#1E0B0C">Docker</text>
+    <text x="50" y="167" font-size="13" font-weight="700" fill="#1F2328">Docker</text>
     
       <g transform="translate(526, 150)">
         <g class="sq" style="animation-delay:0.68s">
-          <rect x="0" y="0" width="76" height="24" rx="6" fill="#F5EAE1" stroke="#EAD3CC" stroke-width="1.2" />
-          <text x="38" y="16" text-anchor="middle" font-size="11" font-weight="400" fill="#7A5E5A">Compose</text>
+          <rect x="0" y="0" width="76" height="24" rx="6" fill="rgba(31, 35, 40, 0.03)" stroke="rgba(31, 35, 40, 0.14)" stroke-width="1.2" />
+          <text x="38" y="16" text-anchor="middle" font-size="11" font-weight="400" fill="#656D76">Compose</text>
         </g>
       </g>
     
     
       <g transform="translate(458, 150)">
         <g class="sq" style="animation-delay:0.62s">
-          <rect x="0" y="0" width="60" height="24" rx="6" fill="#F5EAE1" stroke="#EAD3CC" stroke-width="1.2" />
-          <text x="30" y="16" text-anchor="middle" font-size="11" font-weight="400" fill="#7A5E5A">Nginx</text>
+          <rect x="0" y="0" width="60" height="24" rx="6" fill="rgba(31, 35, 40, 0.03)" stroke="rgba(31, 35, 40, 0.14)" stroke-width="1.2" />
+          <text x="30" y="16" text-anchor="middle" font-size="11" font-weight="400" fill="#656D76">Nginx</text>
         </g>
       </g>
     
     
       <g transform="translate(382, 150)">
         <g class="sq" style="animation-delay:0.56s">
-          <rect x="0" y="0" width="68" height="24" rx="6" fill="#F5EAE1" stroke="#EAD3CC" stroke-width="1.2" />
-          <text x="34" y="16" text-anchor="middle" font-size="11" font-weight="400" fill="#7A5E5A">Docker</text>
+          <rect x="0" y="0" width="68" height="24" rx="6" fill="rgba(31, 35, 40, 0.03)" stroke="rgba(31, 35, 40, 0.14)" stroke-width="1.2" />
+          <text x="34" y="16" text-anchor="middle" font-size="11" font-weight="400" fill="#656D76">Docker</text>
         </g>
       </g>
     
