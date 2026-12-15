@@ -1,0 +1,125 @@
+{
+  "username": "GamzaNavruzovISIT",
+  "shortName": "GAMZA",
+  "role": "DevOps & Software Engineer • Cloud, Automation & Full-Stack",
+  "location": "Norilsk, Russia",
+  "avatar": "profile/avatar.jpg",
+  "about": [
+    {
+      "message": "Building local RAG systems & platform automation",
+      "date": "today"
+    },
+    {
+      "message": "Exploring eBPF observability, FinOps & K8s internals",
+      "date": "this week"
+    },
+    {
+      "message": "Shipped DocMind AI assistant & Avalonia desktop app",
+      "date": "last month"
+    },
+    {
+      "message": "Started building cloud, Linux & software systems",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    { "name": "Linux", "icon": "siLinux" },
+    { "name": "Docker", "icon": "siDocker" },
+    { "name": "Kubernetes", "icon": "siKubernetes" },
+    { "name": "Terraform", "icon": "siTerraform" },
+    { "name": "Ansible", "icon": "siAnsible" },
+    { "name": "GH Actions", "icon": "siGithubactions" },
+    { "name": "Prometheus", "icon": "siPrometheus" },
+    { "name": "Grafana", "icon": "siGrafana" },
+    { "name": "Nginx", "icon": "siNginx" },
+    { "name": "Bash", "icon": "siGnubash" },
+    { "name": "Python", "icon": "siPython" },
+    { "name": "TypeScript", "icon": "siTypescript" },
+    { "name": "React", "icon": "siReact" },
+    { "name": "Node.js", "icon": "siNodedotjs" },
+    { "name": "C#", "icon": "csharp" },
+    { "name": "PostgreSQL", "icon": "siPostgresql" }
+  ],
+  "projects": [
+    {
+      "name": "DocMind",
+      "url": "https://github.com/GamzaNavruzovISIT/DocMind",
+      "description": "Local AI document assistant with RAG chat, OCR & entity extraction.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "tags": ["React", "Ollama", "PostgreSQL"]
+    },
+    {
+      "name": "SoftGIVZ",
+      "url": "https://github.com/GamzaNavruzovISIT/SoftGIVZ",
+      "description": "Cross-platform desktop application built with Avalonia UI & MVVM.",
+      "language": "C#",
+      "languageColor": "#178600",
+      "tags": ["C#", "Avalonia", ".NET"]
+    },
+    {
+      "name": "Linux-Process-Monitoring",
+      "url": "https://github.com/GamzaNavruzovISIT/Linux-Process-Monitoring",
+      "description": "Automated Linux process watchdog with systemd timers & HTTPS alerts.",
+      "language": "Shell",
+      "languageColor": "#89E051",
+      "tags": ["Bash", "systemd", "Linux"]
+    },
+    {
+      "name": "DockerHub",
+      "url": "https://github.com/GamzaNavruzovISIT/DockerHub",
+      "description": "Custom Nginx container builds, multi-compose stacks & Portainer labs.",
+      "language": "Docker",
+      "languageColor": "#2496ED",
+      "tags": ["Docker", "Nginx", "Compose"]
+    }
+  ],
+  "links": [
+    {
+      "name": "Telegram",
+      "handle": "@muwahhidtab",
+      "url": "https://t.me/muwahhidtab",
+      "icon": "siTelegram"
+    },
+    {
+      "name": "GitHub",
+      "handle": "GamzaNavruzovISIT",
+      "url": "https://github.com/GamzaNavruzovISIT",
+      "icon": "siGithub"
+    },
+    {
+      "name": "Website",
+      "handle": "polaruniversity.ru",
+      "url": "https://polaruniversity.ru",
+      "icon": "globe"
+    },
+    {
+      "name": "Email",
+      "handle": "ngamzabeg@gmail.com",
+      "url": "mailto:ngamzabeg@gmail.com",
+      "icon": "siGmail"
+    }
+  ],
+  "colors": {
+    "light": {
+      "bg": "#FBF3EC",
+      "surface": "#F5EAE1",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "accent": "#E1141A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+      "portrait": ["#F1E2DD", "#F7D0CA", "#F4A49B", "#EB6963", "#E1141A", "#B60E14", "#78070B"]
+    },
+    "dark": {
+      "bg": "#140A0B",
+      "surface": "#1C0F10",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "accent": "#FF5A5E",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
+      "portrait": ["#24100F", "#471014", "#731016", "#A61219", "#E1141A", "#F4474C", "#FF8A8E"]
+    }
+  }
+}
