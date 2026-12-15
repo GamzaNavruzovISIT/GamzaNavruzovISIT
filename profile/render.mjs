@@ -513,7 +513,7 @@ function renderAboutCard(config, palette) {
     const msgX = isHead ? 286 : 162;
 
     return `
-      <g class="sq" style="animation-delay:${delay}s">
+      <g class="commit-row" style="animation-delay:${delay}s">
         <circle cx="56" cy="${y}" r="7" fill="${isHead ? palette.accent : palette.bg}" stroke="${palette.accent}" stroke-width="3" />
         <text x="82" y="${y + 5}" font-size="14" font-weight="700" fill="${palette.accent}">${hash}</text>
         ${
@@ -529,6 +529,18 @@ function renderAboutCard(config, palette) {
   });
 
   const extraCss = `
+    .commit-row {
+      opacity: 1;
+      animation: row-fade 12s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+      animation-fill-mode: both;
+    }
+    @keyframes row-fade {
+      0% { opacity: 0; transform: translateX(-10px); }
+      7% { opacity: 1; transform: translateX(0); }
+      82% { opacity: 1; transform: translateX(0); }
+      90% { opacity: 0; transform: translateX(-10px); }
+      100% { opacity: 0; transform: translateX(-10px); }
+    }
     .branch-line {
       stroke-dasharray: ${lineLen};
       stroke-dashoffset: 0;
@@ -574,12 +586,14 @@ function renderStackCard(config, palette) {
     const iconContent = getIconSvgContent(tool.icon, 32, palette.text);
 
     return `
-      <g class="flip-tile" transform="translate(${x}, ${y})" style="animation-delay:${delay}s">
-        <rect x="0" y="0" width="${tileW}" height="${tileH}" rx="12" fill="${palette.surface}" stroke="${palette.border}" stroke-width="1.5" />
-        <g transform="translate(${(tileW - 34) / 2}, 20) scale(1.42)">
-          ${iconContent}
+      <g transform="translate(${x}, ${y})">
+        <g class="flip-tile" style="animation-delay:${delay}s">
+          <rect x="0" y="0" width="${tileW}" height="${tileH}" rx="12" fill="${palette.surface}" stroke="${palette.border}" stroke-width="1.5" />
+          <g transform="translate(${(tileW - 34) / 2}, 20) scale(1.42)">
+            ${iconContent}
+          </g>
+          <text x="${tileW / 2}" y="86" text-anchor="middle" font-size="13" font-weight="700" fill="${palette.text}">${esc(tool.name)}</text>
         </g>
-        <text x="${tileW / 2}" y="86" text-anchor="middle" font-size="13" font-weight="700" fill="${palette.text}">${esc(tool.name)}</text>
       </g>
     `;
   });
@@ -741,10 +755,12 @@ function renderLanguagesCard(data, palette) {
     const shade = langShades[idx % langShades.length];
     const delay = (0.25 + idx * 0.12).toFixed(2);
     return `
-      <g class="sq" transform="translate(${legendX}, ${y})" style="animation-delay:${delay}s">
-        <rect x="0" y="0" width="14" height="14" rx="4" fill="${shade}" />
-        <text x="24" y="12" font-size="14" font-weight="700" fill="${palette.text}">${esc(item.name)}</text>
-        <text x="${width - legendX - 34}" y="12" text-anchor="end" font-size="14" font-weight="400" fill="${palette.secondary}">${item.percent}%</text>
+      <g transform="translate(${legendX}, ${y})">
+        <g class="sq" style="animation-delay:${delay}s">
+          <rect x="0" y="0" width="14" height="14" rx="4" fill="${shade}" />
+          <text x="24" y="12" font-size="14" font-weight="700" fill="${palette.text}">${esc(item.name)}</text>
+          <text x="${width - legendX - 34}" y="12" text-anchor="end" font-size="14" font-weight="400" fill="${palette.secondary}">${item.percent}%</text>
+        </g>
       </g>
     `;
   });
@@ -900,9 +916,11 @@ function renderProjectCard(project, index, palette) {
     cursorX -= pillW;
     const delay = (0.2 + index * 0.12 + i * 0.06).toFixed(2);
     tagNodes.push(`
-      <g class="sq" transform="translate(${cursorX}, 150)" style="animation-delay:${delay}s">
-        <rect x="0" y="0" width="${pillW}" height="24" rx="6" fill="${palette.surface}" stroke="${palette.border}" stroke-width="1.2" />
-        <text x="${pillW / 2}" y="16" text-anchor="middle" font-size="11" font-weight="400" fill="${palette.secondary}">${esc(tag)}</text>
+      <g transform="translate(${cursorX}, 150)">
+        <g class="sq" style="animation-delay:${delay}s">
+          <rect x="0" y="0" width="${pillW}" height="24" rx="6" fill="${palette.surface}" stroke="${palette.border}" stroke-width="1.2" />
+          <text x="${pillW / 2}" y="16" text-anchor="middle" font-size="11" font-weight="400" fill="${palette.secondary}">${esc(tag)}</text>
+        </g>
       </g>
     `);
     cursorX -= 8;

@@ -155,38 +155,48 @@
     <rect class="sq" x="212" y="280" width="18" height="18" rx="4" fill="#A98F8B" style="animation-delay:1.51s" />
     <rect class="sq" x="234" y="280" width="18" height="18" rx="4" fill="#A98F8B" style="animation-delay:1.52s" />
     
-      <g class="sq" transform="translate(290, 94)" style="animation-delay:0.25s">
-        <rect x="0" y="0" width="14" height="14" rx="4" fill="#FF5A5E" />
-        <text x="24" y="12" font-size="14" font-weight="700" fill="#FBF3EC">TypeScript</text>
-        <text x="306" y="12" text-anchor="end" font-size="14" font-weight="400" fill="#A98F8B">36%</text>
+      <g transform="translate(290, 94)">
+        <g class="sq" style="animation-delay:0.25s">
+          <rect x="0" y="0" width="14" height="14" rx="4" fill="#FF5A5E" />
+          <text x="24" y="12" font-size="14" font-weight="700" fill="#FBF3EC">TypeScript</text>
+          <text x="306" y="12" text-anchor="end" font-size="14" font-weight="400" fill="#A98F8B">36%</text>
+        </g>
       </g>
     
     
-      <g class="sq" transform="translate(290, 130)" style="animation-delay:0.37s">
-        <rect x="0" y="0" width="14" height="14" rx="4" fill="#E1141A" />
-        <text x="24" y="12" font-size="14" font-weight="700" fill="#FBF3EC">C#</text>
-        <text x="306" y="12" text-anchor="end" font-size="14" font-weight="400" fill="#A98F8B">26%</text>
+      <g transform="translate(290, 130)">
+        <g class="sq" style="animation-delay:0.37s">
+          <rect x="0" y="0" width="14" height="14" rx="4" fill="#E1141A" />
+          <text x="24" y="12" font-size="14" font-weight="700" fill="#FBF3EC">C#</text>
+          <text x="306" y="12" text-anchor="end" font-size="14" font-weight="400" fill="#A98F8B">26%</text>
+        </g>
       </g>
     
     
-      <g class="sq" transform="translate(290, 166)" style="animation-delay:0.49s">
-        <rect x="0" y="0" width="14" height="14" rx="4" fill="#9A1218" />
-        <text x="24" y="12" font-size="14" font-weight="700" fill="#FBF3EC">Python</text>
-        <text x="306" y="12" text-anchor="end" font-size="14" font-weight="400" fill="#A98F8B">18%</text>
+      <g transform="translate(290, 166)">
+        <g class="sq" style="animation-delay:0.49s">
+          <rect x="0" y="0" width="14" height="14" rx="4" fill="#9A1218" />
+          <text x="24" y="12" font-size="14" font-weight="700" fill="#FBF3EC">Python</text>
+          <text x="306" y="12" text-anchor="end" font-size="14" font-weight="400" fill="#A98F8B">18%</text>
+        </g>
       </g>
     
     
-      <g class="sq" transform="translate(290, 202)" style="animation-delay:0.61s">
-        <rect x="0" y="0" width="14" height="14" rx="4" fill="#5A0D12" />
-        <text x="24" y="12" font-size="14" font-weight="700" fill="#FBF3EC">Shell</text>
-        <text x="306" y="12" text-anchor="end" font-size="14" font-weight="400" fill="#A98F8B">12%</text>
+      <g transform="translate(290, 202)">
+        <g class="sq" style="animation-delay:0.61s">
+          <rect x="0" y="0" width="14" height="14" rx="4" fill="#5A0D12" />
+          <text x="24" y="12" font-size="14" font-weight="700" fill="#FBF3EC">Shell</text>
+          <text x="306" y="12" text-anchor="end" font-size="14" font-weight="400" fill="#A98F8B">12%</text>
+        </g>
       </g>
     
     
-      <g class="sq" transform="translate(290, 238)" style="animation-delay:0.73s">
-        <rect x="0" y="0" width="14" height="14" rx="4" fill="#A98F8B" />
-        <text x="24" y="12" font-size="14" font-weight="700" fill="#FBF3EC">JavaScript</text>
-        <text x="306" y="12" text-anchor="end" font-size="14" font-weight="400" fill="#A98F8B">8%</text>
+      <g transform="translate(290, 238)">
+        <g class="sq" style="animation-delay:0.73s">
+          <rect x="0" y="0" width="14" height="14" rx="4" fill="#A98F8B" />
+          <text x="24" y="12" font-size="14" font-weight="700" fill="#FBF3EC">JavaScript</text>
+          <text x="306" y="12" text-anchor="end" font-size="14" font-weight="400" fill="#A98F8B">8%</text>
+        </g>
       </g>
     
   

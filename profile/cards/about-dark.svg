@@ -31,6 +31,18 @@
       100% { opacity: 0; transform: scale(0.35); }
     }
     
+    .commit-row {
+      opacity: 1;
+      animation: row-fade 12s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+      animation-fill-mode: both;
+    }
+    @keyframes row-fade {
+      0% { opacity: 0; transform: translateX(-10px); }
+      7% { opacity: 1; transform: translateX(0); }
+      82% { opacity: 1; transform: translateX(0); }
+      90% { opacity: 0; transform: translateX(-10px); }
+      100% { opacity: 0; transform: translateX(-10px); }
+    }
     .branch-line {
       stroke-dasharray: 162;
       stroke-dashoffset: 0;
@@ -65,7 +77,7 @@
   
     <line class="branch-line" x1="56" y1="98" x2="56" y2="260" stroke="#FF5A5E" stroke-width="3" stroke-linecap="round" />
     
-      <g class="sq" style="animation-delay:0.20s">
+      <g class="commit-row" style="animation-delay:0.20s">
         <circle cx="56" cy="98" r="7" fill="#FF5A5E" stroke="#FF5A5E" stroke-width="3" />
         <text x="82" y="103" font-size="14" font-weight="700" fill="#FF5A5E">505d621</text>
         <rect x="156" y="84" width="118" height="24" rx="6" fill="#1C0F10" stroke="#FF5A5E" stroke-width="1.2" />
@@ -75,7 +87,7 @@
       </g>
     
     
-      <g class="sq" style="animation-delay:0.52s">
+      <g class="commit-row" style="animation-delay:0.52s">
         <circle cx="56" cy="152" r="7" fill="#140A0B" stroke="#FF5A5E" stroke-width="3" />
         <text x="82" y="157" font-size="14" font-weight="700" fill="#FF5A5E">78cbdc6</text>
         
@@ -84,7 +96,7 @@
       </g>
     
     
-      <g class="sq" style="animation-delay:0.84s">
+      <g class="commit-row" style="animation-delay:0.84s">
         <circle cx="56" cy="206" r="7" fill="#140A0B" stroke="#FF5A5E" stroke-width="3" />
         <text x="82" y="211" font-size="14" font-weight="700" fill="#FF5A5E">5b77d54</text>
         
@@ -93,7 +105,7 @@
       </g>
     
     
-      <g class="sq" style="animation-delay:1.16s">
+      <g class="commit-row" style="animation-delay:1.16s">
         <circle cx="56" cy="260" r="7" fill="#140A0B" stroke="#FF5A5E" stroke-width="3" />
         <text x="82" y="265" font-size="14" font-weight="700" fill="#FF5A5E">a30e860</text>
         
