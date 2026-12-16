@@ -155,7 +155,7 @@
         <g class="sq" style="animation-delay:0.25s">
           <rect x="0" y="0" width="14" height="14" rx="4" fill="#FF5A5E" />
           <text x="24" y="12" font-size="14" font-weight="700" fill="#F0F6FC">TypeScript</text>
-          <text x="306" y="12" text-anchor="end" font-size="14" font-weight="400" fill="#8B949E">68.1%</text>
+          <text x="306" y="12" text-anchor="end" font-size="14" font-weight="400" fill="#8B949E">68%</text>
         </g>
       </g>
     
@@ -164,7 +164,7 @@
         <g class="sq" style="animation-delay:0.37s">
           <rect x="0" y="0" width="14" height="14" rx="4" fill="#E1141A" />
           <text x="24" y="12" font-size="14" font-weight="700" fill="#F0F6FC">JavaScript</text>
-          <text x="306" y="12" text-anchor="end" font-size="14" font-weight="400" fill="#8B949E">15.9%</text>
+          <text x="306" y="12" text-anchor="end" font-size="14" font-weight="400" fill="#8B949E">16%</text>
         </g>
       </g>
     
