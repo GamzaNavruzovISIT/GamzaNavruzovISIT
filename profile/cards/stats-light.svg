@@ -72,7 +72,8 @@
       <rect class="drop-sq" x="77" y="206" width="46" height="14" rx="4" fill="#F08A80" style="animation-delay:0.28s" />
       <rect class="drop-sq" x="77" y="188" width="46" height="14" rx="4" fill="#F08A80" style="animation-delay:0.34s" />
       <rect class="drop-sq" x="77" y="170" width="46" height="14" rx="4" fill="#E1141A" style="animation-delay:0.40s" />
-      <text class="sq" x="100" y="158" text-anchor="middle" font-size="16" font-weight="700" fill="#1F2328" style="animation-delay:0.51s">33</text>
+      <rect class="drop-sq" x="77" y="152" width="46" height="14" rx="4" fill="#E1141A" style="animation-delay:0.46s" />
+      <text class="sq" x="100" y="140" text-anchor="middle" font-size="16" font-weight="700" fill="#1F2328" style="animation-delay:0.57s">36</text>
       <text x="100" y="302" text-anchor="middle" font-size="13" font-weight="400" fill="#656D76">Commits</text>
     
     
@@ -80,7 +81,7 @@
       <rect class="drop-sq" x="181" y="242" width="46" height="14" rx="4" fill="#F7C6BF" style="animation-delay:0.30s" />
       <rect class="drop-sq" x="181" y="224" width="46" height="14" rx="4" fill="#F7C6BF" style="animation-delay:0.36s" />
       <rect class="drop-sq" x="181" y="206" width="46" height="14" rx="4" fill="#F08A80" style="animation-delay:0.42s" />
-      <text class="sq" x="204" y="194" text-anchor="middle" font-size="16" font-weight="700" fill="#1F2328" style="animation-delay:0.53s">9</text>
+      <text class="sq" x="204" y="194" text-anchor="middle" font-size="16" font-weight="700" fill="#1F2328" style="animation-delay:0.53s">10</text>
       <text x="204" y="302" text-anchor="middle" font-size="13" font-weight="400" fill="#656D76">PRs</text>
     
     
